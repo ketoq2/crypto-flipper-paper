@@ -1,8 +1,8 @@
 # Paper trader — ONEUSDT
 
-**Cash: $71.8741** (+43.748% total, +0.324%/day over 135.1d) — 70 flips done, state: buying
+**Cash: $71.8741** (+43.748% total, +0.323%/day over 135.4d) — 70 flips done, state: buying
 
-Last step (UTC 2026-12-31 08:49:04): buying @ 0.001496 (0% filled, $901 still ahead)
+Last step (UTC 2026-12-31 16:53:04): buying @ 0.001496 (0% filled, $901 still ahead)
 
 Fills are queue-modeled (wait behind resting size; cancels ahead assumed never).
 
